@@ -2,7 +2,7 @@
 
 **Patterns, chords and melodies for any instrument, in time with your song.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Groove Accomplice 1.0 (build 16)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.1 MB · 26 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Groove Accomplice 1.0 (build 20)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 26 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Groove Accomplice: the pad grid, chords, arp, gliss and Melody Assistant](Screenshots/SL_Groove_accomplice_main_GUI.png)
 
@@ -18,37 +18,34 @@
 ## To install
 
 1. Quit your DAW.
-2. Open the download, control-click **Install.command** and choose **Open**. If macOS blocks it: System Settings ▸ Privacy & Security ▸ Open Anyway.
+2. Open the download, control-click **Install.command** and choose **Open**. If macOS blocks it: System Settings ▸ Privacy & Security ▸ Open Anyway. Your Mac may ask for its password, because the plugin goes in the shared plug-ins folder, `/Library/Audio/Plug-Ins/VST3`.
 3. Open your DAW. SL Groove Accomplice is listed under West 9 Studios.
 
 After that it tells you when there is a new version, and installs it when you say so.
 
 ## What's new
 
-- Studio Lab's Groove Accomplice as a plugin, running in time with your song.
-- Plays an instrument of your choice itself, sends its notes to other tracks, or gives you them as a MIDI part you drag out.
-- Up to 128 pads with velocity, pitch, length, Dilla and swing.
-- Chord pads with inversions, open and closed hands, strums and responses, and the chords of your key a click away.
-- Progressions by genre, key changes, and the Melody Assistant.
-- Arp and gliss, with everything ready for automation.
-- Eight patterns to switch between with automation or from the keyboard.
-- Opens and saves Studio Lab's patterns, and reads rhythms, melodies and chords from MIDI files.
+- About has been laid out afresh, across the whole panel. The other West 9 products are shown by their logos, the apps and then the plugins.
+- New in the family: SL Print, which reverses, mirrors, whips and folds back the notes of any VST3 instrument.
+- Installs in the folder where your other plugins are, for everyone who uses the Mac. The older copy in your own folder is removed for you. Your Mac may ask for its password.
+- The instrument you play is closed properly when you quit your DAW. Without that, some could crash it on the way out.
+- Fixed: the list of instruments asked you to come back later every time you opened it.
 
 ## More from West 9 Studios
 
+### Apps
+
 - [Studio Lab](https://github.com/west9studios/Studio-Lab-Releases): batch process samples, mix and arrange music, finalise DJ mixes.
 - [Mix Reference](https://github.com/west9studios/Mix-Reference-Releases): compare your mix with a reference track.
-- [Mac Utility](https://github.com/west9studios/Mac-Utility-Releases): audio workstation maintenance: disk space, plugins, startup items and sample-library tidying.
 - [Sample Analyzer](https://github.com/west9studios/Sample-Analyzer-Releases): analyse sample libraries and song stems.
+- [Mac Utility](https://github.com/west9studios/Mac-Utility-Releases): audio workstation maintenance: disk space, plugins, startup items and sample-library tidying.
 - [Screen Audio](https://github.com/west9studios/Screen-Audio-Releases): capture your screen and your Mac's sound from the menu bar.
 - [Film Deck](https://github.com/west9studios/Film-Deck-Releases): edit video on your Mac.
 - [Film Player](https://github.com/west9studios/Film-Player-Releases): watch your films in almost any format, right where they are.
-- [Code Desk](https://github.com/west9studios/Code-Desk-Releases): lightweight code-editing for your mac.
-- [SL Groove Accomplice](https://github.com/west9studios/SL-Groove-Accomplice-Releases): VST3 plugin: patterns, chords and melodies for any instrument, in time with your song.
-- [SL Instrument](https://github.com/west9studios/SL-Instrument-Releases): VST3 plugin: play your own SFZ instruments and SoundFonts where they are, and build new ones.
+- [Code Desk](https://github.com/west9studios/Code-Desk-Releases): lightweight code-editing for your Mac.
 
----
+### VST3 plugins
 
-SHA-256 of the download: `63fb4f3c225a186db09ce012d3fd1cfd0fa88f84f8ea9fc94fb3c0b2c73463b4`
-
-© 2026 Darren Campbell, West 9 Studios. Free to use. Made with the Steinberg VST3 SDK; VST is a registered trademark of Steinberg Media Technologies GmbH.
+- [SL Groove Accomplice](https://github.com/west9studios/SL-Groove-Accomplice-Releases): patterns, chords and melodies for any instrument, in time with your song.
+- [SL Instrument](https://github.com/west9studios/SL-Instrument-Releases): play your own SFZ instruments and SoundFonts where they are, and build new ones.
+- [SL Print](https://github.com/west9studios/SL-Print-Releases): reverse, mirror, whip and fold back the notes of any VST3 instrument.
