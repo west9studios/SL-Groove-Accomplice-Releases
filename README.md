@@ -2,7 +2,7 @@
 
 **Patterns, chords and melodies for any instrument, in time with your song.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Groove Accomplice 1.0 (build 25)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Groove Accomplice 1.0 (build 26)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Groove Accomplice: the pad grid, chords, arp, gliss and Melody Assistant](Screenshots/SL_Groove_accomplice_main_GUI.png)
 
@@ -25,7 +25,8 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- Housekeeping only: the download page now shows just the newest version.
+- Melody Assistant: find your rhythm first, then tick On. The pads that are already on join the run at once; you had to click each one off and on again before. The same goes for a rhythm laid before its first chord.
+- A pad you make normal stays normal when the Melody Assistant is switched off and on.
 
 ## More from West 9 Studios
 
