@@ -2,7 +2,7 @@
 
 **Patterns, chords and melodies for any instrument, in time with your song.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Groove Accomplice 1.0 (build 24)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Groove Accomplice 1.0 (build 25)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Groove Accomplice: the pad grid, chords, arp, gliss and Melody Assistant](Screenshots/SL_Groove_accomplice_main_GUI.png)
 
@@ -25,15 +25,7 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- New in the family: SL One Shot, which plays one-shots from your own folders, and single hits straight out of loops.
-- Fixed: SL Print's vamp and whip were shown but never heard when it was the instrument here. They are heard now, and the note stays on the beat.
-- Play in this panel, with your DAW stopped, now counts as the song playing for the instrument as well: delays follow the tempo, SL One Shot takes its turns from the first, and SL Print adds its vamp and whip.
-- An instrument that changes its own delay when you choose another sound still lands in time.
-- Swing, and the arp's Swing, show two numbers: ours, and in brackets the one to set on your DAW's quantise grid so that both line up.
-- The Swing sliders move in exact steps, so what they say is what you get. 62% could be a little more or less before.
-- Random velocity and Humanise show on the pads: the Velocity view, the chosen pad and the pads' brightness all show the velocity that is played. So do the ghosts of your other patterns.
-- Another shows its new velocities at once. It is dimmed when nothing in the pattern is left to chance.
-- Change a random velocity by hand and the pad keeps yours, until you press Another.
+- Housekeeping only: the download page now shows just the newest version.
 
 ## More from West 9 Studios
 
