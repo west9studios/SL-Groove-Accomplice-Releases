@@ -2,7 +2,7 @@
 
 **Patterns, chords and melodies for any instrument, in time with your song.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Groove Accomplice 1.0.1 (build 29)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Groove Accomplice 1.0.2 (build 31)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Groove Accomplice: the pad grid, chords, arp, gliss and Melody Assistant](Screenshots/SL_Groove_accomplice_main_GUI.png)
 
@@ -26,7 +26,7 @@ After that it tells you when there is a new version, and installs it when you sa
 ## What's new
 
 - Small fixes and improvements, so everything works as it should.
-- New in the family: Wire Desk, which draws app, web and phone screens as wireframes, and Wax Lyrical, which helps you write songs.
+- The other West 9 products are easier to look through: five in a row, in About and in Help.
 
 ## More from West 9 Studios
 
