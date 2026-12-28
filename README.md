@@ -2,7 +2,7 @@
 
 **Patterns, chords and melodies for any instrument, in time with your song.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Groove Accomplice 1.0 (build 26)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Groove Accomplice 1.0.1 (build 29)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Groove Accomplice: the pad grid, chords, arp, gliss and Melody Assistant](Screenshots/SL_Groove_accomplice_main_GUI.png)
 
@@ -25,8 +25,8 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- Melody Assistant: find your rhythm first, then tick On. The pads that are already on join the run at once; you had to click each one off and on again before. The same goes for a rhythm laid before its first chord.
-- A pad you make normal stays normal when the Melody Assistant is switched off and on.
+- Small fixes and improvements, so everything works as it should.
+- New in the family: Wire Desk, which draws app, web and phone screens as wireframes, and Wax Lyrical, which helps you write songs.
 
 ## More from West 9 Studios
 
@@ -40,6 +40,8 @@ After that it tells you when there is a new version, and installs it when you sa
 - [Film Deck](https://github.com/west9studios/Film-Deck-Releases): edit video on your Mac.
 - [Film Player](https://github.com/west9studios/Film-Player-Releases): watch your films in almost any format, right where they are.
 - [Code Desk](https://github.com/west9studios/Code-Desk-Releases): lightweight code-editing for your Mac.
+- [Wire Desk](https://github.com/west9studios/Wire-Desk-Releases): draw screens as wireframes that people and AIs can build from.
+- [Wax Lyrical](https://github.com/west9studios/Wax-Lyrical-Releases): write songs with rhymes, syllables and ideas beside you.
 
 ### VST3 plugins
 
