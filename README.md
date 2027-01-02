@@ -2,7 +2,7 @@
 
 **Patterns, chords and melodies for any instrument, in time with your song.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Groove Accomplice 1.0.2 (build 31)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.2 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Groove Accomplice 1.0.3 (build 42)**](https://github.com/west9studios/SL-Groove-Accomplice-Releases/releases/latest) · 3.3 MB · 2 January 2027 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Groove Accomplice: the pad grid, chords, arp, gliss and Melody Assistant](Screenshots/SL_Groove_accomplice_main_GUI.png)
 
@@ -26,7 +26,22 @@ After that it tells you when there is a new version, and installs it when you sa
 ## What's new
 
 - Small fixes and improvements, so everything works as it should.
-- The other West 9 products are easier to look through: five in a row, in About and in Help.
+- Repeat: one held chord becomes a rhythm. Set a repeat on any pad the chord passes through, from 1/4 to 1/64, straight, triplet or dotted, and it strikes again and again from there. When it ends, the chord rings on.
+- Repeat works on chords, melody notes and drum hits alike, and can get louder or softer as it goes. It has a view of its own above the grid, and a Help page.
+- Ask the AI knows about repeats too, and can write them.
+- About has a Footprint section: how hard the plugin is working.
+- On an iPad, a folder you have opened stays open and stays there, even when the iPad is nearly full.
+- On an iPad, opening the same folder again shows what is new in it.
+- On the iPad, Drag MIDI and MIDI to Files… are gone: StudioPort doesn't let a file out yet. Record the notes instead, from several at once if you like: Help, Playing your instruments, says how.
+- On the iPad, files left behind in StudioPort's storage by the old buttons are cleared away.
+- On the iPad, long messages are shown in full.
+- On the iPad, Drag MIDI takes the pattern out to a track, and MIDI to Files… saves it outside StudioPort. Whether each works depends on StudioPort: the plugin says so if it can't.
+- On the iPad, the keys light up as you type.
+- On the iPad, opening an AI's chat leaves your question ready to paste, not the chat's address.
+- On the iPad, the lit pad follows the song more closely and more smoothly.
+- On the iPad, the first note of a pattern is no longer left out when the app says a moment late that the song has started.
+- On the iPad, About lists where the song started, stopped and moved to, to send to us if a pattern seems out of step.
+- SL Groove Accomplice has an iPad edition, for StudioPort and apps such as Cubasis. The grid, the chords and progressions, the Melody Assistant, the arp and gliss, all eight banks and asking an AI are there, made for a finger.
 
 ## More from West 9 Studios
 
